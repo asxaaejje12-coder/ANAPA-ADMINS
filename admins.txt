@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Администрация</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0a0000;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 500px;
+            width: 100%;
+            padding: 20px 0;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #ff0000;
+            font-size: 28px;
+            text-shadow: 0 0 30px #ff0000, 0 0 60px #ff000066;
+            letter-spacing: 4px;
+        }
+        .header .sub {
+            color: #883333;
+            font-size: 12px;
+            letter-spacing: 6px;
+            margin-top: 5px;
+        }
+        .section {
+            margin-bottom: 25px;
+            background: #0d0000;
+            border-radius: 20px;
+            padding: 15px;
+            border: 1px solid #330000;
+            box-shadow: 0 0 30px rgba(255,0,0,0.05);
+        }
+        .section-title {
+            color: #ff3333;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-align: center;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #220000;
+            margin-bottom: 12px;
+            text-shadow: 0 0 20px #ff000066;
+        }
+        .admin-card {
+            background: #120000;
+            margin: 8px 0;
+            padding: 12px 18px;
+            border-radius: 14px;
+            border-left: 3px solid #ff0000;
+            box-shadow: 0 0 15px rgba(255,0,0,0.08);
+            transition: 0.3s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .admin-card:hover {
+            box-shadow: 0 0 30px rgba(255,0,0,0.25);
+            border-left-width: 5px;
+        }
+        .admin-name {
+            color: #ff4444;
+            font-size: 16px;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(255,0,0,0.2);
+        }
+        .admin-name a {
+            color: #ff4444;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .admin-name a:hover {
+            color: #ff8888;
+            text-shadow: 0 0 20px #ff0000;
+        }
+        .admin-role {
+            color: #884444;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: right;
+            max-width: 45%;
+        }
+        .footer {
+            text-align: center;
+            color: #331111;
+            font-size: 11px;
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+        @media (max-width: 480px) {
+            .admin-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+                padding: 14px 16px;
+            }
+            .admin-role {
+                text-align: left;
+                max-width: 100%;
+                font-size: 10px;
+            }
+            .admin-name {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>⛧ АДМИНИСТРАЦИЯ ⛧</h1>
+        <div class="sub">— КРАСНЫЙ НЕОН —</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">👑 Руководство сервера</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/kak_dela_bellucci" target="_blank">Carloss_Bellucci</a></div><div class="admin-role">Главный администратор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/ya_bellucci" target="_blank">Sergey_Bellucci</a></div><div class="admin-role">Основной главный администратор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/id809845991" target="_blank">Dmitry_Klint</a></div><div class="admin-role">Заместитель главного администратора</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/person41k" target="_blank">Pavel_Drago</a></div><div class="admin-role">Руководитель</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/milanamoon" target="_blank">Milana_Moon</a></div><div class="admin-role">Руководитель</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">⚡ Кураторы и заместители</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/milkissdoroy" target="_blank">Sandro_Radrigas</a></div><div class="admin-role">Куратор агентов поддержки</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/milanamoon" target="_blank">Milana_Moon</a></div><div class="admin-role">Зам. куратора агентов поддержки</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/evgeniomax" target="_blank">Evgeni_Moskovskii</a></div><div class="admin-role">Куратор организаций</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/t.fayzrakhmanov" target="_blank">Tole_Fayzra</a></div><div class="admin-role">Зам. куратора организаций</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">🛠 Технический специалист</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://forum.blackrussia.online/redirect?to=aHR0cHM6Ly92ay5jb20vaWQ3NDg1NTQ3OTA=" target="_blank">Arman_Tverskoy</a></div><div class="admin-role">Технический специалист</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">🔥 Старшие администраторы</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/asxaAlomarov" target="_blank">Asxa_Alomarov</a></div><div class="admin-role">Старший администратор</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">⚔️ Администраторы</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/id854498048" target="_blank">Rick_Sweety</a></div><div class="admin-role">Администратор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/fushan" target="_blank">Ken_Bellucci</a></div><div class="admin-role">Администратор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/pasha_harwony" target="_blank">Pasha_Harwony</a></div><div class="admin-role">Администратор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/darkmoon09" target="_blank">Appolinaria_Major</a></div><div class="admin-role">Администратор</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">⭐ Старшие модераторы</div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/santabarabara2009" target="_blank">Legenda_Hokage</a></div><div class="admin-role">Старший модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/n.donsckoy" target="_blank">Nekit_Donsckoy</a></div><div class="admin-role">Старший модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/nik_darkk" target="_blank">Nikolay_Darkk</a></div><div class="admin-role">Старший модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/id553307659" target="_blank">Evgeniy_Motteo</a></div><div class="admin-role">Старший модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="https://vk.com/id526709797" target="_blank">Lenkin_Karapetyan</a></div><div class="admin-role">Старший модератор</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">🛡 Модераторы</div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Zagir_Vexstone</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Timosha_Smirnov</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Dmitriy_Kachanov</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Mike_Maestro</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Nesko_Trossard</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Tom_Soiro</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Santizz_Bellucci</a></div><div class="admin-role">Модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Semka_Fedorov</a></div><div class="admin-role">Модератор</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">🌙 Младшие модераторы</div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Sasha_Demente</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Kesha_Grames</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Khalifa_Mitin</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Rich_Valente</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Era_Republic</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Bounty_Bellucci</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Bayra_Wimpy</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Edward_Kaneki</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Pasha_Staff</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Kostya_Bellucci</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Sultik_Sultikovich</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Mash_Vandead</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Alexandr_Milton</a></div><div class="admin-role">Мл. модератор</div></div>
+        <div class="admin-card"><div class="admin-name"><a href="#">Alexander_Fearsome</a></div><div class="admin-role">Мл. модератор</div></div>
+    </div>
+
+    <div class="footer">⛧ ВСЯ ВЛАСТЬ КРАСНОМУ НЕОНУ ⛧</div>
+
+</div>
+</body>
+</html>
